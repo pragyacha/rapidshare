@@ -1,0 +1,99 @@
+#root {
+  width: 100%;
+}
+
+
+/* scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+  -webkit-border-radius: 10px;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  -webkit-border-radius: 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.5);
+}
+
+::-webkit-scrollbar-thumb:window-inactive {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+h1::selection,
+h2::selection,
+h3::selection,
+h4::selection,
+h5::selection,
+h6::selection,
+p::selection,
+a::selection,
+span::selection,
+div::selection {
+  color: white;
+  background-color: #092e46;
+}
+
+.f-10{
+  font-size: 10px;
+}
+.f-11{
+  font-size: 11px;
+}
+.f-12{
+  font-size: 11px;
+}
+.f-13{
+  font-size: 13px;
+}
+.f-14{
+  font-size: 14px;
+}
+.f-17{
+  font-size: 15px;
+}
+.top-12{
+  margin: 13px 0px 13px !important;
+}
+.top-13{
+  margin: 0px 0px 0px !important;
+}
+.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
+}
+
+.share-body-sec{
+  background-color: #f8f9fa;
+}
+
+
+.line-break{
+  line-break: anywhere;
+}
+.white-space-nowrap {
+    white-space: nowrap;
+}
+
+
+.n-flies-list .select-none {
+    background: #f0f4f9 ;
+}
+
+.n-folder-set .n-folder-list:nth-child(odd) {
+    background: #efefef ;
+}
+
+.n-folder-list:hover{
+  background-color: #dddddd !important;
+}
+.select-none:hover{
+  background-color: #dddddd !important;
+}
